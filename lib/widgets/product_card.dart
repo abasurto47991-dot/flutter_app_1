@@ -14,8 +14,8 @@ class ProductCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final reviews = context.watch<ReviewsProvider>();
-    final promedio = reviews.promedio(product.id);
-    final total = reviews.totalDe(product.id);
+    final promedio = reviews.average(product.id);
+    final total = reviews.totalFor(product.id);
 
     return Card(
       clipBehavior: Clip.antiAlias,
